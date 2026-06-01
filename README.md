@@ -31,7 +31,7 @@ whether a memory design helps, under fault injection, without a GPU in sight.
 - **Event-sourced → replayable → testable.** Every observation is an `Event` with a
   caller-supplied timestamp, so `cmd/bench` replays long-horizon sessions
   deterministically and scores recall. The proof rig is the point.
-- **Harness-agnostic.** A ~50-line [pi](https://github.com/badlogic/pi-mono)
+- **Harness-agnostic.** A ~50-line [pi](https://github.com/earendil-works/pi)
   extension bridges a real coding agent to the daemon (inject on
   `before_agent_start`, ship events per turn) — so you test against a *popular*
   harness instead of rebuilding one. pi is just one client of the same HTTP seam.

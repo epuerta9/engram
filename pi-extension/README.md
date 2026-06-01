@@ -1,6 +1,6 @@
 # engram ↔ pi bridge
 
-A thin [pi](https://github.com/badlogic/pi-mono) extension that gives any pi
+A thin [pi](https://github.com/earendil-works/pi) extension that gives any pi
 session long-term memory backed by the `engramd` Go daemon. **No memory logic
 lives here** — it injects what `engramd` recalls and ships events back. All the
 research is in Go, behind two HTTP calls.
@@ -25,7 +25,7 @@ research is in Go, behind two HTTP calls.
 pi's `ExtensionAPI` evolves. Two spots in `engram.ts` are marked `VERIFY:` — the
 `before_agent_start` hook (context injection) and the per-message lifecycle event
 (event capture). Check the exact names/signatures in pi's
-[`docs/extensions.md`](https://github.com/badlogic/pi-mono/blob/main/packages/coding-agent/docs/extensions.md)
+[`docs/extensions.md`](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/docs/extensions.md)
 and adjust. The bridge is deliberately tiny so this is a 5-minute reconcile.
 
 ## The seam
