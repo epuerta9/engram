@@ -1,0 +1,7 @@
+/engramd
+/bench
+bin/
+*.db
+.DS_Store
+node_modules/
+*.tmp
